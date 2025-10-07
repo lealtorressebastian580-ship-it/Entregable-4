@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>sobre mi</title>
+</head>
+<body>
+    <header>
+        <h1>Mi página personal</h1>
+        <h2>Conóceme un poco más</h2>
+    </header>
+
+    <img src="foto.jpg" alt="Foto de perfil"> 
+    <hr>
+    <h3>Perfil</h3>
+    <p>Soy una profesional apasionada por el conocimiento, la tecnología y el desarrollo web. Me interesa la innovación, la eduación y la transformación social desde la academia y el sector productivo.</p>
+
+    <h3>Hobbies</h3>
+    <ul>
+        <li>leer libros</li>
+        <li>Caminar</li>
+        <li>Viajar</li>
+        <li>Trabajar</li>
+    </ul>
+
+    <table>
+        <tr>
+            <th>Idioma</th>
+            <th>Nivel</th>
+            <th>Certificado</th>
+        </tr>
+        <tr>
+            <td>Español</td>
+            <th>Nativo</th>
+            <td>No aplica</td>
+        </tr>
+        <tr>
+            <td>Inglés</td>
+            <td>Básico</td>
+        </tr>
+    </table>
+
+    <footer>
+        <h4>Datos de contactos: </h4>
+        <h4>Correo: slealt@unicesar.edu.co</h4>
+        <h4>celular: 314 8368758</h4>
+        <h4>Sitio Web: www.unicesar.edu.co</h4>
+    </footer>
+
+</body>
+</html>
+<h1>Formulario de Registro</h1>
+    <form>
+        <label>Fecha de solicitud</label>
+        <input type="date" name="fecha" required>
+        <label>Nombre</label>
+        <input type="texto" name="Nombre" required>
+        <label>Correo Electrónico</label>
+        <input type="email" name="email" required>
+        <label>Celular</label>
+        <input type="tel" name="cel" required>
+        <label>Mensaje</label>
+        <textarea></textarea>
+        <label>Pais</label>
+        <select required>
+            <option value="se">seleccionar</option>
+            <option value="es">España</option>
+            <option value="mx">Mexico</option>
+            <option value="co">Colombia</option>
+            <option value="ar">Argentina</option>
+        </select>
+        <input type="submit" value="Enviar" required>
+    </form>
+<div class="contact-form">
+        <h2>Formulario de Contacto</h2>
+        <form>
+            <label>Fecha de solicitud</label>
+            <input type="date" name="fecha" id="fecha" required>
+            <label>Nombre</label>
+            <input type="texto" name="Nombre" id="Nombre" required>
+            <label>Correo Electrónico</label>
+            <input type="email" name="email" id="email" required>
+            <label>Celular</label>
+            <input type="tel" name="cel" required>
+            <label>Mensaje</label>
+            <textarea></textarea>
+            <label>Descripción</label>
+            <input type="text" name="descripcion" id="descripcion" required>
+            <label>Pais</label>
+            <select required>
+                <option value="se">seleccionar</option>
+                <option value="es">España</option>
+                <option value="mx">Mexico</option>
+                <option value="co">Colombia</option>
+                <option value="ar">Argentina</option>
+            </select>
+            <input type="submit" value="Enviar" required>
+        </form>
+    </div>
+    <const form= document.querySelector(".contact-form form");
+
+    form.addEventListener("submit", (Event) => { 
+        <Event.preventDefault();
+    
+    <const nombre = document.getElementById('Nombre').value;
+    const descripcion = document.getElementById('descripcion').value;
+    const correo = document.getElementById('email').value;
+    
+    console log("Nombre:", nombre);
+    console.log("Descripción:", descripcion);
+    console.log("Correo:", correo);
+
+    alert("Hola " + nombre + ", su correo es " + correo + " y su motivo de contacto es: \n" + descripcion);
+});
